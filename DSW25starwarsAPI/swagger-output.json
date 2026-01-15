@@ -1,0 +1,653 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "StarWars API Documentation",
+    "description": "API de Star Wars creada con Node.js, Express y Swagger",
+    "version": "1.0.0"
+  },
+  "host": "localhost:3000",
+  "basePath": "/",
+  "schemes": [
+    "http"
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "description": "",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/characters/": {
+      "get": {
+        "tags": [
+          "Characters"
+        ],
+        "description": "Get all characters with only id, name, species, and affiliation fields",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Characters"
+        ],
+        "description": "Create a new character",
+        "parameters": [
+          {
+            "name": "obj",
+            "in": "body",
+            "description": "Character information.",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/Character"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          },
+          "400": {
+            "description": "Bad Request"
+          }
+        }
+      }
+    },
+    "/api/characters/{id}": {
+      "get": {
+        "tags": [
+          "Characters"
+        ],
+        "description": "Get a character by ID",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Characters"
+        ],
+        "description": "Updates an existing character. Fields not included in the request body will remain unchanged.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Character data to update (only include fields you want to change).",
+            "schema": {
+              "$ref": "#/definitions/UpdateCharacter"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Characters"
+        ],
+        "description": "Delete a character by ID",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      }
+    },
+    "/api/characters/{id}/starships": {
+      "get": {
+        "tags": [
+          "Characters"
+        ],
+        "description": "Get all starships piloted by a specific character",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "integer",
+            "description": "ID of the character to fetch starships for"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Characters"
+        ],
+        "description": "Add a starship to a character\\'s list of piloted starships",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Starship ID to add",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/AddStarshipToCharacter"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      }
+    },
+    "/api/characters/{id}/starships/{shipId}": {
+      "delete": {
+        "tags": [
+          "Characters"
+        ],
+        "description": "Removes the link between a starship and a character.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "shipId",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "400": {
+            "description": "Bad Request"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      }
+    },
+    "/api/starships/": {
+      "get": {
+        "tags": [
+          "Starships"
+        ],
+        "description": "Get all starships",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Starships"
+        ],
+        "description": "Create a new starship",
+        "parameters": [
+          {
+            "name": "obj",
+            "in": "body",
+            "description": "Starship information.",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/Starship"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          },
+          "400": {
+            "description": "Bad Request"
+          }
+        }
+      }
+    },
+    "/api/starships/{id}": {
+      "get": {
+        "tags": [
+          "Starships"
+        ],
+        "description": "Get a starship by ID",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Starships"
+        ],
+        "description": "Update an existing starship",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Starship information.",
+            "schema": {
+              "$ref": "#/definitions/UpdateStarship"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Starships"
+        ],
+        "description": "Delete a starship by ID",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      }
+    },
+    "/api/planets/": {
+      "get": {
+        "tags": [
+          "Planets"
+        ],
+        "description": "Get all planets",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Planets"
+        ],
+        "description": "Create a new planet",
+        "parameters": [
+          {
+            "name": "obj",
+            "in": "body",
+            "description": "Planet information.",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/Planet"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          },
+          "400": {
+            "description": "Bad Request"
+          }
+        }
+      }
+    },
+    "/api/planets/{id}": {
+      "get": {
+        "tags": [
+          "Planets"
+        ],
+        "description": "Get a planet by ID",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Planets"
+        ],
+        "description": "Update an existing planet",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Planet information.",
+            "schema": {
+              "$ref": "#/definitions/UpdatePlanet"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Planets"
+        ],
+        "description": "Delete a planet by ID",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      }
+    },
+    "/api/planets/{id}/characters": {
+      "get": {
+        "tags": [
+          "Planets"
+        ],
+        "description": "Get all characters from a specific planet",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "Character": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "Juank Javawalker"
+        },
+        "species": {
+          "type": "string",
+          "example": "Re-Human"
+        },
+        "homeworld_id": {
+          "type": "number",
+          "example": 1
+        },
+        "height": {
+          "type": "number",
+          "example": 172
+        },
+        "mass": {
+          "type": "number",
+          "example": 77
+        },
+        "starship_ids": {
+          "type": "array",
+          "example": [
+            1,
+            5
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "affiliation": {
+          "type": "string",
+          "example": "Rebel Alliance"
+        },
+        "description": {
+          "type": "string",
+          "example": "A brave Java knight."
+        }
+      },
+      "required": [
+        "name",
+        "species"
+      ]
+    },
+    "UpdateCharacter": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "Juank Javawalker"
+        },
+        "species": {
+          "type": "string",
+          "example": "Re-Human"
+        },
+        "homeworld_id": {
+          "type": "number",
+          "example": 1
+        },
+        "height": {
+          "type": "number",
+          "example": 172
+        },
+        "mass": {
+          "type": "number",
+          "example": 77
+        },
+        "starship_ids": {
+          "type": "array",
+          "example": [
+            1,
+            3,
+            4
+          ],
+          "items": {
+            "type": "number"
+          }
+        },
+        "affiliation": {
+          "type": "string",
+          "example": "Rebel Alliance"
+        },
+        "description": {
+          "type": "string",
+          "example": "A brave Java knight."
+        }
+      }
+    },
+    "Planet": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "Naboo"
+        },
+        "climate": {
+          "type": "string",
+          "example": "temperate"
+        },
+        "terrain": {
+          "type": "string",
+          "example": "grassy hills, swamps, forests, mountains"
+        }
+      },
+      "required": [
+        "name",
+        "climate"
+      ]
+    },
+    "UpdatePlanet": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "Naboo"
+        },
+        "climate": {
+          "type": "string",
+          "example": "temperate"
+        },
+        "terrain": {
+          "type": "string",
+          "example": "grassy hills, swamps, forests, mountains"
+        }
+      }
+    },
+    "Starship": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "P-Wing"
+        },
+        "model": {
+          "type": "string",
+          "example": "T-65 P-wing"
+        }
+      },
+      "required": [
+        "name",
+        "model"
+      ]
+    },
+    "UpdateStarship": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "P-Wing"
+        },
+        "model": {
+          "type": "string",
+          "example": "T-65 P-wing"
+        }
+      }
+    },
+    "AddStarshipToCharacter": {
+      "type": "object",
+      "properties": {
+        "starship_id": {
+          "type": "number",
+          "example": 4
+        }
+      }
+    }
+  }
+}

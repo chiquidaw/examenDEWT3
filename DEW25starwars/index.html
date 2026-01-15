@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Wars</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Star Wars</h1>
+    </header>
+    <div id="planets-list"></div>
+    <div id="container">
+        <div id="characters-container">
+            <h2>Personajes 
+                <button onclick="window.createModal.showModal()">Crear personaje</button>
+            </h2>
+            <table id="characters-table">
+                <thead>
+                    <th>Nombre</th>
+                    <th>Especie</th>
+                    <th>Afiliación</th>
+                </thead>
+                <tbody id="characters-table-body"></tbody>
+            </table>
+        </div>
+        <div id="character-details">
+            <h2>Detalles del Personaje</h2>
+            <div id="character-info">
+                <p>Selecciona un personaje para ver sus detalles.</p>
+<!-- Ejemplo de visualización de un personaje:
+        <h3>Luke Skywalker</h3>
+        <p><strong>Descripción:</strong> The farm boy who became a Jedi Knight.</p>
+        <p><strong>Especie:</strong> Human</p>
+        <p><strong>Afiliación:</strong> Rebel Alliance</p>
+        <p><strong>Planeta Natal:</strong> Tatooine</p>
+        <p><strong>Naves Estelares que pilota:</strong> </p>
+            <ul>
+                <li>X-wing</li>
+                <li>Imperial Shuttle</li>
+            </ul>
+        <p><button onclick="">Eliminar personaje</button></p>
+                   
+ -->
+            </div>
+        </div>
+    </div>
+    <dialog id="createModal">
+        <div>
+            <h1>Crear Personaje</h1>
+            <h2>Crea aquí los campos para la recogida de datos que necesita la API para crear un personaje.</h2>
+            <p>
+                <label for="">Campo 1: </label>
+                <input type="text" name="">
+            </p>
+
+            <p>
+                <label for="">Planeta de origen: </label>
+                <select name="homeworld_id" id="selectPlanets">
+                    <option value="1">Tierra</option>
+                    <option value="2">Venus</option>
+                    <option value="3">Marte</option>
+                </select>
+            </p>
+            <p>
+                <label for="">Descripción: </label>
+                <textarea name="description"></textarea>
+            </p>
+            <p>
+                <button onclick="window.createModal.close();">Cancelar</button>
+                <button onclick="pon-aqui-el-nombre-de-tu-funcion()">Crear</button>
+            </p>
+        </div>
+    </dialog>
+</body>
+</html>

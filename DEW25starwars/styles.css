@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #000 0%, #1a1a2e 100%);
+    font-family: 'Orbitron', sans-serif;
+    color: #ffd700;
+    min-height: 100vh;
+}
+
+#container {
+    display: grid;
+    grid-template-columns: 13fr 21fr;
+    grid-template-rows: 1fr;
+    grid-column-gap: 10px;
+    grid-row-gap: 10px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#characters-container {
+    background: rgba(0, 0, 0, 0.7);
+    border: 3px solid #ffd700;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3), inset 0 0 20px rgba(255, 215, 0, 0.1);
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+h1, h2 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+h1 {
+    font-size: 36px;
+    text-align: center;
+    margin: 40px;
+}
+
+p {
+    line-height: 1.8;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+textarea {
+    width: 100%;
+    height: 80px;
+    background-color: #000;
+    border: 2px solid #ffd700;
+    border-radius: 5px;
+    color: #ffd700;
+    padding: 10px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    box-shadow: inset 0 0 10px rgba(255, 215, 0, 0.3);
+    resize: vertical;
+}
+
+#characters-table {
+    width: 100%; 
+    border-collapse: collapse;
+}
+
+#characters-table th, #characters-table td {
+    border: 1px solid #ffd700;
+    padding: 2px 3px;
+    text-align: left;
+}
+
+#characters-table th {
+    background-color: #333;
+}
+
+#characters-table-body tr:nth-child(even) {
+    background-color: rgba(255, 215, 0, 0.2);
+}
+
+#characters-table-body tr:hover {
+    background-color: rgba(255, 215, 0, 0.3);
+    cursor: pointer;
+}
+
+#character-details {
+    background: rgba(0, 0, 0, 0.7);
+    border: 3px solid #ffd700;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3), inset 0 0 20px rgba(255, 215, 0, 0.1);
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+#character-details ul {
+    list-style-type: none;
+    margin-left: 20px;
+}
+
+#character-details li {
+    margin: 8px 0;
+    padding-left: 20px;
+    position: relative;
+}
+
+#character-details li:before {
+    content: "★";
+    position: absolute;
+    left: 0;
+    color: #ffd700;
+}
+
+#createModal {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: rgba(0, 0, 0, 0.9);
+    border: none;
+    max-width: none;
+}
+
+#createModal div {
+    background-color: #000;
+    max-width: 900px;
+    width: 90%;
+    margin: 60px auto;
+    border: 3px solid #ffd700;
+    border-radius: 5px;
+    padding: 20px;
+    color: #ffd700;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3), inset 0 0 20px rgba(255, 215, 0, 0.1);
+}
+
+#createModal div p {
+    display: grid;
+    grid-template-columns: 13fr 21fr;
+    grid-template-rows: 1fr;
+    grid-column-gap: 10px;
+    grid-row-gap: 10px;
+}
+
+#createModal div p label {
+    text-align: right;
+    font-weight: bold;
+}
+
+button {
+    background-color: #ffd700;
+    margin: 5px;
+    color: #000;
+    border: 2px solid #ffd700;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+button:hover {
+    background-color: #000;
+    color: #ffd700;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+}
+
+#planets-list {
+    text-align: center;
+    margin: 20px;
+}

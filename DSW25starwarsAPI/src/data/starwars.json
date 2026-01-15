@@ -1,0 +1,343 @@
+{
+  "characters": [
+    {
+      "id": 1,
+      "name": "Luke Skywalker",
+      "species": "Human",
+      "height": 172,
+      "mass": 77,
+      "homeworld_id": 1,
+      "starship_ids": [1, 5],
+      "affiliation": "Rebel Alliance",
+      "description": "The farm boy who became a Jedi Knight."
+    },
+    {
+      "id": 2,
+      "name": "Darth Vader",
+      "species": "Human",
+      "height": 202,
+      "mass": 136,
+      "homeworld_id": 1,
+      "starship_ids": [3],
+      "affiliation": "Galactic Empire",
+      "description": "A Dark Lord of the Sith."
+    },
+    {
+      "id": 3,
+      "name": "Leia Organa",
+      "species": "Human",
+      "height": 150,
+      "mass": 49,
+      "homeworld_id": 1,
+      "starship_ids": [],
+      "affiliation": "Rebel Alliance",
+      "description": "A princess and a leader of the Rebel Alliance."
+    },
+    {
+      "id": 4,
+      "name": "Han Solo",
+      "species": "Human",
+      "height": 180,
+      "mass": 80,
+      "homeworld_id": 6,
+      "starship_ids": [2],
+      "affiliation": "Rebel Alliance",
+      "description": "A cynical smuggler."
+    },
+    {
+      "id": 5,
+      "name": "Yoda",
+      "species": "Yoda's species",
+      "height": 66,
+      "mass": 17,
+      "homeworld_id": null,
+      "starship_ids": [],
+      "affiliation": "Jedi Order",
+      "description": "A wise and powerful Jedi Master."
+    },
+    {
+      "id": 6,
+      "name": "Obi-Wan Kenobi",
+      "species": "Human",
+      "height": 182,
+      "mass": 77,
+      "homeworld_id": 1,
+      "starship_ids": [4],
+      "affiliation": "Jedi Order",
+      "description": "A noble Jedi Master."
+    },
+    {
+      "id": 7,
+      "name": "Chewbacca",
+      "species": "Wookiee",
+      "height": 228,
+      "mass": 112,
+      "homeworld_id": 9,
+      "starship_ids": [2],
+      "affiliation": "Rebel Alliance",
+      "description": "A loyal Wookiee warrior."
+    },
+    {
+      "id": 8,
+      "name": "R2-D2",
+      "species": "Droid",
+      "height": 96,
+      "mass": 32,
+      "homeworld_id": null,
+      "starship_ids": [],
+      "affiliation": "Rebel Alliance",
+      "description": "An astromech droid."
+    },
+    {
+      "id": 9,
+      "name": "C-3PO",
+      "species": "Droid",
+      "height": 167,
+      "mass": 75,
+      "homeworld_id": null,
+      "starship_ids": [],
+      "affiliation": "Rebel Alliance",
+      "description": "A protocol droid."
+    },
+    {
+      "id": 10,
+      "name": "Palpatine",
+      "species": "Human",
+      "height": 170,
+      "mass": 75,
+      "homeworld_id": 2,
+      "starship_ids": [],
+      "affiliation": "Galactic Empire",
+      "description": "The Sith Lord who became Emperor."
+    },
+    {
+      "id": 11,
+      "name": "Boba Fett",
+      "species": "Human",
+      "height": 183,
+      "mass": 78,
+      "homeworld_id": 1,
+      "starship_ids": [6],
+      "affiliation": "Bounty Hunters' Guild",
+      "description": "A notorious bounty hunter."
+    },
+    {
+      "id": 12,
+      "name": "Lando Calrissian",
+      "species": "Human",
+      "height": 177,
+      "mass": 79,
+      "homeworld_id": 6,
+      "starship_ids": [7],
+      "affiliation": "Rebel Alliance",
+      "description": "A smooth-talking gambler and pilot."
+    },
+    {
+      "id": 13,
+      "name": "Qui-Gon Jinn",
+      "species": "Human",
+      "height": 193,
+      "mass": 89,
+      "homeworld_id": 1,
+      "starship_ids": [8],
+      "affiliation": "Jedi Order",
+      "description": "A maverick Jedi Master."
+    },
+    {
+      "id": 14,
+      "name": "Mace Windu",
+      "species": "Human",
+      "height": 188,
+      "mass": 84,
+      "homeworld_id": 1,
+      "starship_ids": [9],
+      "affiliation": "Jedi Order",
+      "description": "A senior member of the Jedi Council."
+    },
+    {
+      "id": 15,
+      "name": "Darth Maul",
+      "species": "Zabrak",
+      "height": 175,
+      "mass": 80,
+      "homeworld_id": 10,
+      "starship_ids": [],
+      "affiliation": "Sith",
+      "description": "A fierce Sith apprentice."
+    },
+    {
+      "id": 16,
+      "name": "Jabba the Hutt",
+      "species": "Hutt",
+      "height": 175,
+      "mass": 1358,
+      "homeworld_id": 4,
+      "starship_ids": [],
+      "affiliation": "Criminal Underworld",
+      "description": "A powerful crime lord."
+    },
+    {
+      "id": 17,
+      "name": "Padmé Amidala",
+      "species": "Human",
+      "height": 165,
+      "mass": 45,
+      "homeworld_id": 7,
+      "starship_ids": [],
+      "affiliation": "Galactic Republic",
+      "description": "The Queen and later Senator of Naboo."
+    },
+    {
+      "id": 18,
+      "name": "Anakin Skywalker",
+      "species": "Human",
+      "height": 188,
+      "mass": 84,
+      "homeworld_id": 1,
+      "starship_ids": [10],
+      "affiliation": "Jedi Order / Galactic Empire",
+      "description": "The Chosen One who became Darth Vader."
+    },
+    {
+      "id": 19,
+      "name": "Finn",
+      "species": "Human",
+      "height": 178,
+      "mass": 73,
+      "homeworld_id": null,
+      "starship_ids": [],
+      "affiliation": "Resistance",
+      "description": "A former stormtrooper who joined the Resistance."
+    },
+    {
+      "id": 20,
+      "name": "Rey",
+      "species": "Human",
+      "height": 170,
+      "mass": 54,
+      "homeworld_id": null,
+      "starship_ids": [],
+      "affiliation": "Resistance",
+      "description": "A scavenger who becomes a Jedi."
+    }
+  ],
+  "planets": [
+    {
+      "id": 1,
+      "name": "Tatooine",
+      "climate": "Arid",
+      "terrain": "Desert"
+    },
+    {
+      "id": 2,
+      "name": "Alderaan",
+      "climate": "Temperate",
+      "terrain": "Grasslands, Mountains"
+    },
+    {
+      "id": 3,
+      "name": "Hoth",
+      "climate": "Frozen",
+      "terrain": "Tundra, Ice Caves"
+    },
+    {
+      "id": 4,
+      "name": "Dagobah",
+      "climate": "Murky",
+      "terrain": "Swamp, Jungles"
+    },
+    {
+      "id": 5,
+      "name": "Endor",
+      "climate": "Temperate",
+      "terrain": "Forests, Mountains"
+    },
+    {
+      "id": 6,
+      "name": "Corellia",
+      "climate": "Temperate",
+      "terrain": "Plains, Forests"
+    },
+    {
+      "id": 7,
+      "name": "Naboo",
+      "climate": "Temperate",
+      "terrain": "Grassy Hills, Swamps, Forests, Mountains"
+    },
+    {
+      "id": 8,
+      "name": "Mustafar",
+      "climate": "Hot",
+      "terrain": "Volcanoes, Lava Rivers"
+    },
+    {
+      "id": 9,
+      "name": "Kashyyyk",
+      "climate": "Tropical",
+      "terrain": "Forests, Mountains"
+    },
+    {
+      "id": 10,
+      "name": "Bespin",
+      "climate": "Temperate",
+      "terrain": "Gas Giant"
+    }
+  ],
+  "starships": [
+    {
+      "id": 1,
+      "name": "X-wing",
+      "model": "T-65 X-wing"
+    },
+    {
+      "id": 2,
+      "name": "Millennium Falcon",
+      "model": "YT-1300 light freighter"
+    },
+    {
+      "id": 3,
+      "name": "TIE Advanced x1",
+      "model": "Twin Ion Engine"
+    },
+    {
+      "id": 4,
+      "name": "Star Destroyer",
+      "model": "Imperial I-class"
+    },
+    {
+      "id": 5,
+      "name": "Imperial Shuttle",
+      "model": "Lambda-class T-4a"
+    },
+    {
+      "id": 6,
+      "name": "Slave I",
+      "model": "Firespray-31"
+    },
+    {
+      "id": 7,
+      "name": "A-wing",
+      "model": "RZ-1 A-wing"
+    },
+    {
+      "id": 8,
+      "name": "B-wing",
+      "model": "A/SF-01 B-wing"
+    },
+    {
+      "id": 9,
+      "name": "Y-wing",
+      "model": "BTL Y-wing"
+    },
+    {
+      "id": 10,
+      "name": "TIE Fighter",
+      "model": "Twin Ion Engine"
+    },
+    {
+      "id": 11,
+      "name": "Death Star",
+      "model": "DS-1 Orbital Battle Station"
+    }
+  ]
+}
